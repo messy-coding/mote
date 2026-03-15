@@ -4,8 +4,6 @@ Mote is a Discord bot designed to help you with **uploading 7TV emotes** to your
 It works with *7tv.app*, a website/browser extension acting as a database for emotes, which was designed for *twitch.tv*.<br>
 The bot also allows you to upload emotes from attached images.
 
-This is a more robust version of my [previous Discord bot of the same name](https://github.com/finahdinner/mote-old).
-
 ---
 
 **Bot Usage:**
